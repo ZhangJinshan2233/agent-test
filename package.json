@@ -12,6 +12,7 @@
   "dependencies": {
     "@langchain/core": "^1.1.42",
     "@langchain/openai": "^1.4.5",
-    "dotenv": "^17.4.2"
+    "dotenv": "^17.4.2",
+    "js-tiktoken": "^1.0.21"
   }
 }
